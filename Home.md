@@ -4,4 +4,4 @@ Thank you for purchasing ROOT Admin. If you have any questions feel free to emai
 
 **Table of contents**
 
-* Overview
+* [Overview](https://github.com/mrholek/Root/wiki/Overview)
