@@ -21,3 +21,75 @@ var nav = {
     color: 'dark' // options: light, dark
 }
 ```
+
+## Option 2
+
+![Option 2](https://github.com/mrholek/Root/blob/docs/img/2.jpg)
+
+```js
+//Layout options
+var header = {
+    fixed: true, // true or false
+    color: 'light', // options: light, dark
+}
+
+var brand = {
+    color: 'light' // options: light, dark
+}
+
+var nav = {
+    active: true,
+    position: 'sidebar', // options: sidebar, top
+    fixed: true, // true or false
+    compact: false, // true or false Available only for sidebar-nav
+    color: 'dark' // options: light, dark
+}
+```
+
+## Option 3
+
+![Option 3](https://github.com/mrholek/Root/blob/docs/img/3.jpg)
+
+```js
+//Layout options
+var header = {
+    fixed: true, // true or false
+    color: 'dark', // options: light, dark
+}
+
+var brand = {
+    color: 'dark' // options: light, dark
+}
+
+var nav = {
+    active: true,
+    position: 'sidebar', // options: sidebar, top
+    fixed: true, // true or false
+    compact: false, // true or false Available only for sidebar-nav
+    color: 'dark' // options: light, dark
+}
+```
+
+## Option 4
+
+![Option 4](https://github.com/mrholek/Root/blob/docs/img/4.jpg)
+
+```js
+//Layout options
+var header = {
+    fixed: true, // true or false
+    color: 'light', // options: light, dark
+}
+
+var brand = {
+    color: 'light' // options: light, dark
+}
+
+var nav = {
+    active: true,
+    position: 'sidebar', // options: sidebar, top
+    fixed: true, // true or false
+    compact: false, // true or false Available only for sidebar-nav
+    color: 'light' // options: light, dark
+}
+```
