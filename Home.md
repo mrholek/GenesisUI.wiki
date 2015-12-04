@@ -4,5 +4,6 @@ Thank you for purchasing ROOT Admin. If you have any questions feel free to emai
 
 **Table of contents**
 
-* [Overview](https://github.com/mrholek/Root/wiki/Overview)
+* [Overview](Overview)
 * [Page Structure](Page-Structure)
+* [Routing](Routing)
