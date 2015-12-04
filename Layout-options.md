@@ -1,8 +1,13 @@
+ROOT has a number of different layout options. You can change them in app.js config file
+
 ## Option 1
 
 ![Option 1](https://github.com/mrholek/Root/blob/docs/img/1.jpg)
 
+app.js config:
 ```js
+...
+
 //Layout options
 var header = {
     fixed: true, // true or false
@@ -20,13 +25,18 @@ var nav = {
     compact: false, // true or false Available only for sidebar-nav
     color: 'dark' // options: light, dark
 }
+
+...
 ```
 
 ## Option 2
 
 ![Option 2](https://github.com/mrholek/Root/blob/docs/img/2.jpg)
 
+app.js config:
 ```js
+...
+
 //Layout options
 var header = {
     fixed: true, // true or false
@@ -44,13 +54,18 @@ var nav = {
     compact: false, // true or false Available only for sidebar-nav
     color: 'dark' // options: light, dark
 }
+
+...
 ```
 
 ## Option 3
 
 ![Option 3](https://github.com/mrholek/Root/blob/docs/img/3.jpg)
 
+app.js config:
 ```js
+...
+
 //Layout options
 var header = {
     fixed: true, // true or false
@@ -68,13 +83,18 @@ var nav = {
     compact: false, // true or false Available only for sidebar-nav
     color: 'dark' // options: light, dark
 }
+
+...
 ```
 
 ## Option 4
 
 ![Option 4](https://github.com/mrholek/Root/blob/docs/img/4.jpg)
 
+app.js config:
 ```js
+...
+
 //Layout options
 var header = {
     fixed: true, // true or false
@@ -92,13 +112,18 @@ var nav = {
     compact: false, // true or false Available only for sidebar-nav
     color: 'light' // options: light, dark
 }
+
+...
 ```
 
 ## Option 5
 
 ![Option 5](https://github.com/mrholek/Root/blob/docs/img/5.jpg)
 
+app.js config:
 ```js
+...
+
 //Layout options
 var header = {
     fixed: true, // true or false
@@ -116,13 +141,18 @@ var nav = {
     compact: true, // true or false Available only for sidebar-nav
     color: 'light' // options: light, dark
 }
+
+...
 ```
 
 ## Option 6
 
 ![Option 6](https://github.com/mrholek/Root/blob/docs/img/6.jpg)
 
+app.js config:
 ```js
+...
+
 //Layout options
 var header = {
     fixed: true, // true or false
@@ -140,4 +170,6 @@ var nav = {
     compact: false, // true or false Available only for sidebar-nav
     color: 'light' // options: light, dark
 }
+
+...
 ```
