@@ -1,4 +1,4 @@
-### Root documentation
+### [Root documentation](Home)
 
 * [Overview](Overview)
 * [Page Structure](Page-Structure)
