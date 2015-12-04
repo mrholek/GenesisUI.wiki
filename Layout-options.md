@@ -1,5 +1,7 @@
 ## Option 1
 
+![Option 1](https://github.com/mrholek/Root/blob/docs/img/1.jpg)
+
 ```js
 //Layout options
 var header = {
