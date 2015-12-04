@@ -1,4 +1,4 @@
-## index.html
+## Main structure - index.html
 
 ```html
 <!--
@@ -46,7 +46,7 @@
 		<script src="js/libs/angular-breadcrumb.min.js"></script>
 		<script src="js/libs/loading-bar.min.js"></script>
 
-		<!-- AngularJS GENESIS App scripts -->
+		<!-- AngularJS App scripts -->
 		<script src="js/app.js"></script>
 		<script src="js/routes.js"></script>
 		<script src="js/controllers.js"></script>
@@ -55,4 +55,59 @@
 
 	</body>
 </html>
+```
+
+## Full Layout
+
+```html
+<!-- Navbar -->
+<div ng-include="'views/coreElements/navbar.html'"></div>
+
+<!-- Navigation -->
+<div ng-include="'views/coreElements/navigation.html'"></div>
+
+<!-- Main content -->
+<main id="content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="h2"><span ncy-breadcrumb-last></span></h1>
+        <div class="text-muted"> {{ subtitle }}</div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div ncy-breadcrumb></div>
+
+    <!-- Breadcrumb Menu-->
+    <div breadcrumbm-menu>
+        <div class="btn-group" role="group" aria-label="Button group with nested dropdown">
+            <a class="btn btn-secondary" href="#"><i class="icon-speech"></i></a>
+            <a class="btn btn-secondary" ui-sref="app.main"><i class="icon-graph"></i> &nbsp;Dashboard</a>
+
+            <div class="btn-group" role="group">
+                <button id="btnGroupDrop1" type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <i class="icon-settings"></i> &nbsp;Settings
+                </button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="btnGroupDrop1">
+                    <div class="dropdown-header text-center"><strong>{{ 'ACCOUNT' | translate }}</strong></div>
+
+                    <a class="dropdown-item" href="#"><i class="fa fa-tasks"></i> {{ 'TASKS' | translate }}<span class="label label-danger">13</span></a>
+                    <a class="dropdown-item" href="#"><i class="fa fa-comments"></i> {{ 'COMMENTS' | translate }}<span class="label label-warning">234</span></a>
+
+                    <div class="dropdown-header text-center"><strong>{{ 'SETTINGS' | translate }}</strong></div>
+
+                    <a class="dropdown-item" href="#"><i class="fa fa-wrench"></i> {{ 'SETTINGS' | translate }}</a>
+                    <a class="dropdown-item" href="#"><i class="fa fa-usd"></i> {{ 'PAYMENTS' | translate }}<span class="label label-default">75</span></a>
+                    <a class="dropdown-item" href="#"><i class="fa fa-file"></i> {{ 'PROJECTS' | translate }}<span class="label label-primary">2</span></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <ui-view></ui-view>
+    </div><!-- /.conainer-fluid -->
+</main>
+
+<div ng-include="'views/coreElements/footer.html'"></div>
 ```
