@@ -8,3 +8,4 @@ Thank you for purchasing ROOT Admin. If you have any questions feel free to emai
 * [Page Structure](Page-Structure)
 * [Routing](Routing)
 * [Layout Options](Layout-options)
+* [Components](Components)
