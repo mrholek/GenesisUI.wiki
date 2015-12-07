@@ -11,4 +11,15 @@
   
 ## Icons
 1. Font Awesome - [http://fontawesome.io](http://fontawesome.io)
-2. Simple Line Icons - [http://thesabbir.github.io/simple-line-icons/](http://thesabbir.github.io/simple-line-icons/) 
+2. Simple Line Icons - [http://thesabbir.github.io/simple-line-icons/](http://thesabbir.github.io/simple-line-icons/)
+
+## Others
+1. Angular DataTables - [http://l-lin.github.io/angular-datatables/#/welcome](http://l-lin.github.io/angular-datatables/#/welcome)
+2. Angular DateRangerPicker -[https://github.com/fragaria/angular-daterangepicker](https://github.com/fragaria/angular-daterangepicker)
+3. AngularJS ui-select - [https://github.com/angular-ui/ui-select](https://github.com/angular-ui/ui-select)
+4. Ion.RangeSlider - [http://ionden.com/a/plugins/ion.rangeSlider/en.html](http://ionden.com/a/plugins/ion.rangeSlider/en.html)
+5. Angular Toastr - [http://foxandxss.github.io/angular-toastr/](http://foxandxss.github.io/angular-toastr/)
+6. Angular Chart - [http://jtblin.github.io/angular-chart.js/](http://jtblin.github.io/angular-chart.js/)
+7. AngularUI Calendar - [http://angular-ui.github.io/ui-calendar/](http://angular-ui.github.io/ui-calendar/)
+8. Gauge.js - [http://bernii.github.io/gauge.js/](http://bernii.github.io/gauge.js/)
+ 
