@@ -1,10 +1,10 @@
 ## ROOT Admin
 
-ROOT Admin - UI Admin Kit is not just another Admin Template. It goes way beyond hitherto admin templates thanks to transparent code and file structure.
+ROOT Admin - UI Admin Kit is not just another Admin Template. It goes way beyond hitherto admin templates thanks to transparent code and file structure. And if it’s not enough, let’s just add the Root consists bunch of unique features and over 1000 high quality icons., 
 
-The same your SEO will get additional points. And if it’s not enough, let’s just add the Real consists of 15 unique pages, write with LESS, over 1000 high quality icons and the latest version of Bootstrap Framework on board.
+ROOT Admin based on Bootstrap 4, AngularJS, SCSS, Bower & Grunt.
 
-Real is meant to be the UX game changer. Pure & transparent code is devoid of redundant components, so the app is light enough to offer ultimate user experience. This means also mobile devices, where the navigation is the same easy and intuitive as in desktop or laptop. Real Layout API lets you customize your project for almost any device – be it Mobile, Web or WebApp – Real Admin Bootstrap Admin Template covers them all!
+Root is meant to be the UX game changer. Pure & transparent code is devoid of redundant components, so the app is light enough to offer ultimate user experience. This means also mobile devices, where the navigation is the same easy and intuitive as in desktop or laptop. Root Layout API lets you customize your project for almost any device – be it Mobile, Web or WebApp – Root Admin UI Kit covers them all!
 
 ## Bootstrap
 
