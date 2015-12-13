@@ -5,6 +5,7 @@
 * Improvements: SCSS
 * Improvements: Page Subtitles using $stateParams
 * Improvements: Angular Toastr Notifications
+* Improvements: Angular Directives
 
 ## 1.0.0
 * Initial release
