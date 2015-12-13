@@ -3,7 +3,7 @@
 * Updated: Bootstrap 4.0.0-alpha2
 * Added: Angular Animations
 * Improvements: SCSS
-* Improvements: Page Subtitles using $state params
+* Improvements: Page Subtitles using $stateParams
 
 ## 1.0.0
 * Initial release
