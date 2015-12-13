@@ -1,4 +1,5 @@
 ## 1.1.0
+* Updated: Bower 1.7.1
 * Updated: Bootstrap 4.0.0-alpha2
 * Improvements: SCSS
 * Improvements: Page Subtitles using $state params
