@@ -4,6 +4,7 @@
 * Added: Angular Animations
 * Improvements: SCSS
 * Improvements: Page Subtitles using $stateParams
+* Improvements: Angular Toastr Notifications
 
 ## 1.0.0
 * Initial release
