@@ -1,3 +1,6 @@
+## 1.1.1
+* Added: On/Off Switches
+
 ## 1.1.0
 * Updated: Bower 1.7.1
 * Updated: Bootstrap 4.0.0-alpha2
