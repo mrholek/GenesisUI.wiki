@@ -1,3 +1,6 @@
+## 1.1.2
+* Better files organisation
+
 ## 1.1.1
 * Added: On/Off Switches
 
