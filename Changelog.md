@@ -1,4 +1,7 @@
 ## 1.1.3
+* Improvements: App directives
+
+## 1.1.3
 * Added: Widgets with charts
 
 ## 1.1.2
