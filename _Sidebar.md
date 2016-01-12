@@ -1,4 +1,4 @@
-### [GenesisUI documentation](Home)
+### [Documentation](Home)
 
 * [Overview](Overview)
 * [Page Structure](Page-Structure)
