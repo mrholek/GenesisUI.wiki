@@ -1,6 +1,6 @@
-# ROOT Admin - UI Admin Kit
+# GenesisUI - UI Admin Kit
 
-Thank you for purchasing ROOT Admin. If you have any questions feel free to email me: lukasz@bootstrapmaster.com
+Thank you for using GenesisUI. If you have any questions feel free to email me: lukasz@bootstrapmaster.com
 
 **Table of contents**
 
