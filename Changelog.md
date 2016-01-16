@@ -1,3 +1,7 @@
+## 1.1.5
+* Updated: angularjs-slider 2.4.0 ==> 2.4.1
+* Updated: moment 2.11.0 ==> 2.11.1
+
 ## 1.1.4
 * Updated: angular-datatables 0.5.1 ==> 0.5.2
 * Updated: angular-ui-mask 1.6.5 ==> 1.6.7
