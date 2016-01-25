@@ -2,7 +2,7 @@ ROOT has a number of different layout options. You can change them in app.js con
 
 ## Option 1
 
-![Option 1](https://github.com/mrholek/Root/blob/docs/img/1.jpg)
+![Option 1](https://github.com/mrholek/GenesisUI/blob/docs/documentation/img/1.jpg)
 
 app.js config:
 ```js
@@ -31,7 +31,7 @@ var nav = {
 
 ## Option 2
 
-![Option 2](https://github.com/mrholek/Root/blob/docs/img/2.jpg)
+![Option 2](https://github.com/mrholek/GenesisUI/blob/docs/documentation/img/2.jpg)
 
 app.js config:
 ```js
@@ -60,7 +60,7 @@ var nav = {
 
 ## Option 3
 
-![Option 3](https://github.com/mrholek/Root/blob/docs/img/3.jpg)
+![Option 3](https://github.com/mrholek/GenesisUI/blob/docs/documentation/img/3.jpg)
 
 app.js config:
 ```js
@@ -89,7 +89,7 @@ var nav = {
 
 ## Option 4
 
-![Option 4](https://github.com/mrholek/Root/blob/docs/img/4.jpg)
+![Option 4](https://github.com/mrholek/GenesisUI/blob/docs/documentation/img/4.jpg)
 
 app.js config:
 ```js
@@ -118,7 +118,7 @@ var nav = {
 
 ## Option 5
 
-![Option 5](https://github.com/mrholek/Root/blob/docs/img/5.jpg)
+![Option 5](https://github.com/mrholek/GenesisUI/blob/docs/documentation/img/5.jpg)
 
 app.js config:
 ```js
@@ -147,7 +147,7 @@ var nav = {
 
 ## Option 6
 
-![Option 6](https://github.com/mrholek/Root/blob/docs/img/6.jpg)
+![Option 6](https://github.com/mrholek/GenesisUI/blob/docs/documentation/img/6.jpg)
 
 app.js config:
 ```js
